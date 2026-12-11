@@ -26,5 +26,5 @@ export const site = {
     signal: 'https://signal.me/#p/+10000000000',
     bluesky: 'https://bsky.app/profile/example.bsky.social',
   },
-  resumeUrl: '/resume.pdf',
+  resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
 } as const;

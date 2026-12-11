@@ -1,7 +1,7 @@
 # Micah Truelove-Herrick — Portfolio
 
 Personal journalism portfolio. Static site built with [Astro](https://astro.build),
-hosted on Cloudflare Pages.
+hosted on GitHub Pages at <https://micahth04.github.io/portfolio/>.
 
 ## Development
 
@@ -11,6 +11,23 @@ npm run dev       # localhost:4321
 npm run build     # outputs to dist/
 npm run preview   # serve the production build
 ```
+
+Open `/portfolio/` on the local development or preview server.
+
+## Deployment
+
+In the repository's **Settings → Pages → Build and deployment**, set **Source**
+to **GitHub Actions**. The workflow in `.github/workflows/deploy.yml` installs
+the locked dependencies, builds with Astro, and deploys `dist/` on pushes to
+`main`. It can also be run manually from the Actions tab. CI uses Node.js 24.
+
+The default Jekyll workflow cannot build Astro source files: Astro's `---`
+blocks contain JavaScript, not YAML. Publish the Astro build output using the
+included workflow.
+
+The GitHub Pages URL and `/portfolio/` base path are configured in
+`astro.config.mjs`. Public asset links use `import.meta.env.BASE_URL` so they
+include that base path. For a custom domain, update `site` and set `base` to `/`.
 
 ## Articles
 
