@@ -67,7 +67,7 @@ Open **Edit portfolio** in the site footer and sign in with GitHub. On first
 use, the repository owner must [connect Pages CMS](https://pagescms.org/docs/quick-start/)
 and grant its GitHub App access to `micahth04/portfolio`.
 
-In [the portfolio editor](https://app.pagescms.org/micahth04/portfolio/main),
+In [the Pages CMS dashboard](https://app.pagescms.org/), open your portfolio repository and branch, then
 choose **Homepage** to edit the introduction, biography, or contact details.
 Choose **Articles** to edit a clip or create a new one. Saving commits the
 entry to `main`. The [deployment workflow](https://github.com/micahth04/portfolio/actions/workflows/deploy.yml)
